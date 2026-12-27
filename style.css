@@ -124,12 +124,12 @@ img, video { display: block; max-width: 100%; height: auto; }
 .side p { color: var(--mist); }
 .villager { width: clamp(5rem, 9vw, 7.5rem); height: auto; filter: drop-shadow(0 10px 14px rgba(0, 0, 0, 0.5)); }
 .tags { color: var(--gold) !important; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; border-top: 1px solid var(--line); padding-top: 0.8rem; }
-.seasons { margin-top: clamp(1.4rem, 3vw, 2.2rem); }
-.seasons h3 { text-transform: uppercase; font-size: 1.02rem; letter-spacing: 0.08em; color: var(--gold); }
-.seasons ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
-.seasons li { border: 1px solid var(--line); background: rgba(0, 0, 0, 0.25); }
-.seasons img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
-.seasons span { display: block; padding: 0.45rem 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; color: var(--bone); }
+.strip { margin-top: clamp(1.4rem, 3vw, 2.2rem); }
+.strip h3 { text-transform: uppercase; font-size: 1.02rem; letter-spacing: 0.08em; color: var(--gold); }
+.strip ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; }
+.strip li { border: 1px solid var(--line); background: rgba(0, 0, 0, 0.25); }
+.strip img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.strip span { display: block; padding: 0.45rem 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; color: var(--bone); }
 .host { flex-direction: column; align-items: stretch; }
 .host ul { list-style: none; margin: 0.5rem 0 0; padding: 0; display: flex; justify-content: space-around; align-items: end; gap: 0.5rem; }
 .host li { text-align: center; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; }
@@ -163,5 +163,5 @@ img, video { display: block; max-width: 100%; height: auto; }
   .frame { padding: 1rem 0.6rem; }
   .sheet-top, .pillars, .cards, .pair, .faq { grid-template-columns: 1fr; }
   .side { flex-direction: row; }
-  .seasons ul { grid-template-columns: 1fr 1fr; }
+  .strip ul { grid-template-columns: 1fr 1fr; }
 }
