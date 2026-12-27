@@ -1,0 +1,128 @@
+@font-face {
+  font-family: "EB Garamond";
+  src: url("fonts/EBGaramond-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --forest: #14231b;      /* page ground */
+  --forest-deep: #0c1611; /* bars, footer */
+  --moss: #2c4a35;        /* lines on dark */
+  --parchment: #ead9b2;   /* the world sheet */
+  --ink: #2a1f14;         /* text on parchment */
+  --wheat: #e2bf6a;       /* buttons, highlights */
+  --bone: #eee6d3;        /* text on dark */
+  --mist: #b9b49f;        /* secondary text on dark */
+  --step: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--forest);
+  color: var(--bone);
+  font: var(--step)/1.6 "EB Garamond", Georgia, serif;
+  font-variant-numeric: oldstyle-nums;
+}
+
+h1, h2, h3 { font-weight: 400; line-height: 1.15; margin: 0 0 0.5em; }
+h2 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.9rem); letter-spacing: -0.01em; }
+h3 { font-size: 1.35rem; }
+p { margin: 0 0 1em; max-width: 62ch; }
+a { color: var(--wheat); }
+:focus-visible { outline: 2px solid var(--wheat); outline-offset: 3px; }
+
+/* ---------- bar ---------- */
+.bar {
+  position: fixed; inset: 0 0 auto; z-index: 10;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.7rem clamp(1rem, 4vw, 3rem);
+  background: linear-gradient(var(--forest-deep), rgba(12, 22, 17, 0.75));
+  backdrop-filter: blur(6px);
+}
+.mark { color: var(--bone); text-decoration: none; font-size: 1.3rem; }
+.bar nav { display: flex; gap: clamp(0.8rem, 2.5vw, 2rem); }
+.bar nav a { color: var(--mist); text-decoration: none; font-size: 1.05rem; }
+.bar nav a:hover { color: var(--bone); }
+
+/* ---------- hero: the village growing is the first thing you see ---------- */
+.hero { position: relative; min-height: 100svh; display: grid; align-items: end; overflow: hidden; }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(12, 22, 17, 0.86) 0%, rgba(12, 22, 17, 0.45) 38%, rgba(12, 22, 17, 0) 62%), linear-gradient(0deg, var(--forest) 0%, rgba(20, 35, 27, 0) 22%); }
+.hero-text { position: relative; padding: 0 clamp(1.25rem, 6vw, 5rem) clamp(4rem, 12vh, 8rem); max-width: 40rem; }
+.hero h1 { font-size: clamp(3.2rem, 2rem + 6vw, 6.5rem); margin-bottom: 0.15em; letter-spacing: -0.02em; }
+.lede { font-size: clamp(1.35rem, 1.1rem + 1vw, 1.8rem); color: var(--wheat); margin-bottom: 0.6em; }
+.hero-note { position: absolute; right: clamp(1rem, 4vw, 3rem); bottom: 1.2rem; margin: 0; color: var(--mist); font-size: 0.95rem; font-style: italic; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.6rem; }
+.btn { display: inline-block; padding: 0.7rem 1.4rem; text-decoration: none; font-size: 1.1rem; border: 1px solid var(--wheat); }
+.btn.gold { background: var(--wheat); color: var(--forest-deep); }
+.btn.line { color: var(--bone); }
+.btn:hover { filter: brightness(1.08); }
+
+/* ---------- the world: the one parchment sheet on the page ---------- */
+.sheet-wrap { padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 5vw, 4rem); }
+.sheet {
+  max-width: 70rem; margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 6vw, 5rem);
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(255, 248, 225, 0.55), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(150, 110, 55, 0.25), transparent 50%),
+    var(--parchment);
+  color: var(--ink);
+  border-radius: 3px 5px 4px 6px;
+  box-shadow: 0 0 0 1px rgba(90, 60, 25, 0.35), 0 30px 60px -30px rgba(0, 0, 0, 0.7), inset 0 0 80px rgba(120, 80, 30, 0.25);
+}
+.sheet h2 { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); }
+.sheet-lede { font-size: 1.25rem; max-width: 52ch; }
+.pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 2rem; margin: 2.5rem 0 0; }
+.pillars div { border-top: 1px solid rgba(42, 31, 20, 0.35); padding-top: 1rem; }
+.pillars dt { font-size: 1.5rem; margin-bottom: 0.3rem; }
+.pillars dd { margin: 0; }
+
+/* ---------- dark blocks ---------- */
+.block { max-width: 76rem; margin: 0 auto; padding: clamp(3rem, 7vw, 5.5rem) clamp(1.25rem, 5vw, 4rem); border-top: 1px solid var(--moss); }
+.wide-video { margin: 0; }
+.wide-video video { width: 100%; display: block; aspect-ratio: 16 / 9; background: #000; }
+.wide-video figcaption { color: var(--mist); margin-top: 0.6rem; font-style: italic; }
+
+.systems { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); }
+.systems video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; margin-bottom: 1rem; background: #000; }
+.systems p { color: var(--mist); }
+
+.split, .war { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.split-text p { color: var(--mist); }
+.split-text p:first-of-type { color: var(--bone); }
+.villager { height: clamp(16rem, 30vw, 24rem); width: auto; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, 0.5)); }
+.host { display: flex; align-items: end; gap: 0.5rem; }
+.host img { height: clamp(9rem, 16vw, 13rem); width: auto; filter: drop-shadow(0 14px 18px rgba(0, 0, 0, 0.5)); }
+
+.road { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.5rem; counter-reset: step; }
+.road li { position: relative; padding: 1.2rem 0 0 0; border-top: 3px solid var(--moss); }
+.road li.done { border-top-color: var(--wheat); }
+.road li.now { border-top-color: #8fae7e; }
+.road p { color: var(--mist); }
+.road span { font-style: italic; color: var(--bone); }
+
+.about { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: clamp(2rem, 5vw, 4rem); }
+.about p { color: var(--mist); }
+.soon { font-style: italic; }
+
+.faq details { border-bottom: 1px solid var(--moss); padding: 0.9rem 0; max-width: 50rem; }
+.faq summary { cursor: pointer; font-size: 1.3rem; }
+.faq details p { color: var(--mist); margin: 0.6rem 0 0.2rem; }
+
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding: 1.5rem clamp(1.25rem, 5vw, 4rem); background: var(--forest-deep); color: var(--mist); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 760px) {
+  .bar nav { display: none; }
+  .hero-shade { background: linear-gradient(0deg, rgba(12, 22, 17, 0.95) 0%, rgba(12, 22, 17, 0.6) 45%, rgba(12, 22, 17, 0.1) 75%); }
+  .hero-note { position: static; padding: 0 1.25rem 1rem; }
+  .split, .war { grid-template-columns: 1fr; }
+  .villager { justify-self: center; }
+  .host { justify-content: center; }
+}
