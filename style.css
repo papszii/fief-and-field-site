@@ -138,6 +138,14 @@ img, video { display: block; max-width: 100%; height: auto; }
 .foot nav a { color: var(--bone); text-decoration: none; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; }
 .small { color: var(--mist); font-size: 0.9rem; margin: 0.3rem 0 0; }
 
+/* wide screens: the carved side pillars with torches from the concept art */
+@media (min-width: 1100px) {
+  .frame { position: relative; padding-inline: clamp(9rem, 14vw, 13rem); }
+  .frame::before, .frame::after { content: ""; position: absolute; top: 0; bottom: 0; width: clamp(8rem, 12vw, 11rem); background: url("media/pillar_left.jpg") center top / cover no-repeat; }
+  .frame::before { left: 0; }
+  .frame::after { right: 0; background-image: url("media/pillar_right.jpg"); }
+}
+
 /* ---------- mobile: one column, no frame clutter ---------- */
 @media (max-width: 820px) {
   .menu { display: block; }
