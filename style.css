@@ -130,6 +130,11 @@ img, video { display: block; max-width: 100%; height: auto; }
 .strip li { border: 1px solid var(--line); background: rgba(0, 0, 0, 0.25); }
 .strip img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
 .strip span { display: block; padding: 0.45rem 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; color: var(--bone); }
+.cards.modes { grid-template-columns: 1fr 1fr; }
+.modes h3 { text-transform: uppercase; font-size: 1.05rem; letter-spacing: 0.08em; display: inline-block; margin-right: 0.8rem; }
+.modes p { color: var(--mist); }
+.icons { list-style: none; margin: 0.8rem 0 0; padding: 0; display: flex; gap: 0.6rem; }
+.icons img { width: 3.2rem; height: 3.2rem; }
 .host { flex-direction: column; align-items: stretch; }
 .host ul { list-style: none; margin: 0.5rem 0 0; padding: 0; display: flex; justify-content: space-around; align-items: end; gap: 0.5rem; }
 .host li { text-align: center; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.85rem; }
@@ -161,7 +166,7 @@ img, video { display: block; max-width: 100%; height: auto; }
   .hero { min-height: 34rem; align-items: flex-start; }
   .hero .btn.line { display: none; }
   .frame { padding: 1rem 0.6rem; }
-  .sheet-top, .pillars, .cards, .pair, .faq { grid-template-columns: 1fr; }
+  .sheet-top, .pillars, .cards, .cards.modes, .pair, .faq { grid-template-columns: 1fr; }
   .side { flex-direction: row; }
   .strip ul { grid-template-columns: 1fr 1fr; }
 }
