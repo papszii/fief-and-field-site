@@ -77,4 +77,19 @@
     input.addEventListener('change', () => glide(Math.round(+input.value)));
     show(0);
   });
+
+  // Roadmap: drag the wall row, or use the bar and the arrows.
+  const track = document.querySelector('.siege-track');
+  if (track) {
+    const bar = document.querySelector('.siege-bar input');
+    const max = () => track.scrollWidth - track.clientWidth;
+    track.addEventListener('scroll', () => { bar.value = max() > 0 ? track.scrollLeft / max() * 100 : 0; }, { passive: true });
+    bar.addEventListener('input', () => { track.scrollLeft = bar.value / 100 * max(); });
+    document.querySelectorAll('.nudge').forEach(b => b.addEventListener('click', () =>
+      track.scrollBy({ left: +b.dataset.dir * track.clientWidth * 0.6, behavior: still ? 'auto' : 'smooth' })));
+    let x0 = 0, s0 = 0, down = false;
+    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; x0 = e.clientX; s0 = track.scrollLeft; track.classList.add('drag'); });
+    addEventListener('pointermove', e => { if (down) track.scrollLeft = s0 - (e.clientX - x0); });
+    addEventListener('pointerup', () => { down = false; track.classList.remove('drag'); });
+  }
 })();
