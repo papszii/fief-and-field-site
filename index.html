@@ -7,7 +7,7 @@
 <meta name="description" content="Fief & Field is a medieval strategy game for PC. 38 lords in one match on a 7 km² hand-shaped land: build a village, trade, earn titles and lead your squads to war.">
 <meta property="og:title" content="Fief & Field">
 <meta property="og:description" content="Build your fief. Shape a living realm. A medieval strategy game for PC, in development.">
-<meta property="og:image" content="media/hero_timelapse_poster.jpg">
+<meta property="og:image" content="media/hero_montage_poster.jpg">
 <link rel="preload" href="fonts/EBGaramond-Regular.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="favicon.png">
@@ -36,8 +36,8 @@
 <main id="top">
 
 <section class="hero">
-  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/hero_timelapse_poster.jpg" aria-hidden="true">
-    <source src="media/hero_timelapse.mp4" type="video/mp4">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/hero_montage_poster.jpg" aria-hidden="true">
+    <source src="media/hero_montage.mp4" type="video/mp4">
   </video>
   <div class="hero-copy">
     <h1>Build your fief. Shape a living realm.</h1>
@@ -83,14 +83,13 @@
   </article>
   <article class="board reveal">
     <h2 class="carved">From hamlet to stronghold</h2>
-    <p class="note">One lord's town, filmed from one spot as it grows.</p>
-    <!-- placeholder stills until the growth capture (same town, same camera) arrives -->
-    <div class="slider" data-labels="Hamlet,Village,Palisade,Stone walls">
+    <p class="note">One AI lord's town from the same spot, over two hours of play.</p>
+    <div class="slider" data-labels="Hamlet,Village,Watchtowers,Walls &amp; moat">
       <div class="layers">
-        <img src="media/town_cross_fields.webp" alt="A small hamlet among fields" width="1600" height="900">
-        <img src="media/town_coastal_close.webp" alt="A growing village by the coast" width="1600" height="900" loading="lazy">
-        <img src="media/town_lake_walled.webp" alt="A walled town beside a lake" width="1600" height="900" loading="lazy">
-        <img src="media/town_hill_fort.webp" alt="A stone-walled fort with towers on a hill" width="1600" height="900" loading="lazy">
+        <img src="media/growth_1_hamlet.webp" alt="Three minutes in: a hall and a first hut on open ground by the coast" width="1600" height="900">
+        <img src="media/growth_2_village.webp" alt="Half an hour in: roads, cottages and the first fields" width="1600" height="900" loading="lazy">
+        <img src="media/growth_3_towers.webp" alt="Over an hour in: watchtowers ring the village, more fields" width="1600" height="900" loading="lazy">
+        <img src="media/growth_4_walls.webp" alt="Over two hours in: stone walls, towers and a water moat around the town" width="1600" height="900" loading="lazy">
       </div>
       <input type="range" min="0" max="3" step="0.01" value="0" aria-label="Stage of growth">
       <div class="stops"></div>
@@ -106,18 +105,17 @@
     <p>From a single street to the whole coast in one pull of the wheel. Rivers, fords, hills and islands, shaped from real ground.</p>
   </article>
   <article class="board reveal">
-    <h2 class="carved">Squads hold the line</h2>
+    <h2 class="carved">Nearly a thousand men</h2>
     <div class="framed"><video autoplay muted loop playsinline preload="metadata" poster="media/battle.jpg" aria-label="Two lords' squads of spearmen and archers clash">
       <source src="media/battle.mp4" type="video/mp4"></video></div>
-    <p>Spearmen and archers march in squads of twenty, form up on the line you draw, and the front rank takes the blow.</p>
+    <p>Two lords, close to a thousand spearmen and archers. They march in squads of twenty and form up on the line you draw.</p>
   </article>
 </section>
 
 <section id="close" class="board close reveal">
   <h2 class="carved">Up close</h2>
   <div class="close-grid">
-    <!-- placeholder until the house-plot close-up arrives -->
-    <div class="framed"><img src="media/town_row_houses.webp" alt="Cottages with fenced yards and gardens" width="1600" height="900" loading="lazy"></div>
+    <div class="framed"><img src="media/plot_close.webp" alt="Thatched cottages with their yards, fences and chimney smoke, very close" width="1600" height="900" loading="lazy"></div>
     <div class="parchment">
       <p>Every home is laid out from four corner posts. Its yard fills with a garden, a woodpile and a fence as the family grows.</p>
       <ul class="icons" aria-label="Items from Adventure mode">
