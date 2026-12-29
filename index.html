@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fief &amp; Field – a medieval strategy game of land, people and power</title>
-<meta name="description" content="Fief & Field is a medieval strategy game for PC about settlement, trade, titles and war. Settle the land, grow a village, trade with distant lords and rise through the ranks.">
+<meta name="description" content="Fief & Field is a medieval strategy game for PC. 38 lords in one match on a 7 km² hand-shaped land: build a village, trade, earn titles and lead your squads to war.">
 <meta property="og:title" content="Fief & Field">
-<meta property="og:description" content="Build a village. Shape a realm. A medieval strategy game for PC, in development.">
+<meta property="og:description" content="Build your fief. Shape a living realm. A medieval strategy game for PC, in development.">
 <meta property="og:image" content="media/hero_timelapse_poster.jpg">
 <link rel="preload" href="fonts/EBGaramond-Regular.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="style.css">
@@ -14,16 +14,22 @@
 </head>
 <body>
 
-<header class="bar">
-  <a class="mark" href="#top">Fief &amp; Field</a>
-  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Sections">
-    <a href="#world">World</a>
-    <a href="#gameplay">Gameplay</a>
+<header class="beam" id="beam">
+  <nav class="half left" aria-label="Sections">
+    <a href="#seasons">Seasons</a>
+    <a href="#motion">In motion</a>
     <a href="#modes">Modes</a>
+  </nav>
+  <a class="shield" href="#top" aria-label="Fief &amp; Field, back to top"><img src="media/logo.webp" alt="Fief &amp; Field" width="520" height="454"></a>
+  <nav class="half right" aria-label="More sections">
     <a href="#roadmap">Roadmap</a>
     <a href="#devlog">Devlog</a>
-    <a href="#about">About</a>
+    <a href="#support">Support</a>
+  </nav>
+  <button class="menu" aria-expanded="false" aria-controls="drawer">Menu</button>
+  <nav id="drawer" class="drawer" aria-label="All sections">
+    <a href="#numbers">Numbers</a><a href="#seasons">Seasons</a><a href="#motion">In motion</a><a href="#close">Up close</a>
+    <a href="#modes">Modes</a><a href="#roadmap">Roadmap</a><a href="#devlog">Devlog</a><a href="#support">Support</a><a href="#faq">FAQ</a>
   </nav>
 </header>
 
@@ -33,215 +39,164 @@
   <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/hero_timelapse_poster.jpg" aria-hidden="true">
     <source src="media/hero_timelapse.mp4" type="video/mp4">
   </video>
-  <div class="panel hero-panel">
-    <p class="kicker">A medieval strategy game</p>
-    <h1>Fief &amp; Field</h1>
-    <p class="lede">Build a village. Shape a realm.</p>
-    <p>Settle the land, grow a village, trade with distant lords and rise through the ranks.</p>
+  <div class="hero-copy">
+    <h1>Build your fief. Shape a living realm.</h1>
+    <p>A medieval strategy game for PC, in development.</p>
     <div class="actions">
       <a class="btn gold" href="#motion">Watch gameplay</a>
-      <a class="btn line" href="#world">Explore the world</a>
+      <a class="btn line" href="#support">Follow development</a>
     </div>
   </div>
 </section>
 
-<section id="world" class="frame">
-  <div class="sheet">
-    <div class="sheet-top">
-      <div>
-        <p class="kicker ink">The world</p>
-        <h2>A living medieval realm</h2>
-        <p>Coast, river, forest and fertile ground shape a shared landscape. Establish villages, connect distant regions and contend for a crown.</p>
+<div class="realm">
+<span class="glow l" aria-hidden="true"></span><span class="glow r" aria-hidden="true"></span>
+
+<section id="numbers" class="board band reveal" aria-label="By the numbers">
+  <h2 class="carved">By the numbers</h2>
+  <ul class="numbers">
+    <li><span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-4 6 4v11M10 20v-5h4v5"/></svg></span>
+      <b data-count="38">38</b><span>lords in one match</span></li>
+    <li><span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-4 2-6 5-6s5 2 5 6M11 20c0-4 2-6 5-6s5 2 5 6"/></svg></span>
+      <b><i data-count="8">8</i> + <i data-count="30">30</i></b><span>players and AI lords</span></li>
+    <li><span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 19l7-11 4 6 3-4 6 9z"/></svg></span>
+      <b><i data-count="7">7</i> km²</b><span>of hand-shaped land</span></li>
+    <li><span class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3c5 3 7 8 3 14-1 2-4 3-6 2-4-3-3-10 3-16zM9 19c1-5 2-8 5-11"/></svg></span>
+      <b data-count="4">4</b><span>seasons on one map</span></li>
+  </ul>
+</section>
+
+<section id="seasons" class="pair">
+  <article class="board reveal">
+    <h2 class="carved">Four seasons, one view</h2>
+    <p class="note">Drag the lantern. The same village from the same spot, through one year.</p>
+    <div class="slider" data-labels="Spring,Summer,Autumn,Winter">
+      <div class="layers">
+        <img src="media/season_spring.webp" alt="The village in spring" width="1000" height="563">
+        <img src="media/season_summer.webp" alt="The village in summer" width="1000" height="563" loading="lazy">
+        <img src="media/season_autumn.webp" alt="The village in autumn" width="1000" height="563" loading="lazy">
+        <img src="media/season_winter.webp" alt="The village in winter, under snow" width="1000" height="563" loading="lazy">
       </div>
-      <figure class="tile">
-        <img src="media/town_hill_fort.webp" alt="A stone-walled fort with towers on a hillside" width="1600" height="900">
-        <figcaption>Hills, walls &amp; holdings</figcaption>
-      </figure>
+      <input type="range" min="0" max="3" step="0.01" value="0" aria-label="Season">
+      <div class="stops"></div>
     </div>
-    <div class="pillars">
-      <div><h3>Settle</h3><p>Start with a hall and a small holding, then grow street by street.</p></div>
-      <div><h3>Trade</h3><p>Each region brings its own goods; carts and ships carry them to distant cities.</p></div>
-      <div><h3>Rise</h3><p>Earn titles, take vassals and seek the crown.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="motion" class="block">
-  <p class="kicker">Watch gameplay</p>
-  <h2>See the realm in motion</h2>
-  <figure class="framed big">
-    <video controls muted loop playsinline preload="metadata" poster="media/watch_gameplay_zoomout.jpg">
-      <source src="media/watch_gameplay_zoomout.mp4" type="video/mp4">
-    </video>
-    <figcaption class="tag">Settle | Trade | Defend</figcaption>
-  </figure>
-  <p class="note">Real in-game footage: from a walled town out to the whole land, without a cut.</p>
-</section>
-
-<section id="gameplay" class="block">
-  <p class="kicker">Gameplay</p>
-  <h2>The systems that shape a realm</h2>
-  <div class="cards">
-    <article class="card">
-      <div class="framed"><video autoplay muted loop playsinline preload="none" poster="media/card_towns_walls.jpg" aria-hidden="true"><source src="media/card_towns_walls.mp4" type="video/mp4"></video></div>
-      <h3>Towns &amp; walls</h3>
-      <p>Grow a settlement and defend its borders with palisades, stone walls and moats.</p>
-    </article>
-    <article class="card">
-      <div class="framed"><video autoplay muted loop playsinline preload="none" poster="media/card_land_water.jpg" aria-hidden="true"><source src="media/card_land_water.mp4" type="video/mp4"></video></div>
-      <h3>Land &amp; water</h3>
-      <p>Use roads, rivers, fords and high ground across one hand-made land.</p>
-    </article>
-    <article class="card">
-      <div class="framed"><video autoplay muted loop playsinline preload="none" poster="media/card_growing_realms.jpg" aria-hidden="true"><source src="media/card_growing_realms.mp4" type="video/mp4"></video></div>
-      <h3>Days &amp; seasons</h3>
-      <p>Watch the village change through the day: lit windows at dusk, snow in winter.</p>
-    </article>
-  </div>
-</section>
-
-<section id="village" class="block">
-  <p class="kicker">Life in the village</p>
-  <h2>A settlement built to feel lived in</h2>
-  <div class="pair">
-    <figure class="framed">
-      <video autoplay muted loop playsinline preload="none" poster="media/village_life.jpg" aria-hidden="true"><source src="media/village_life.mp4" type="video/mp4"></video>
-    </figure>
-    <div class="panel side">
-      <img class="villager" src="media/unit_villager.webp" alt="A villager with a hammer, rendered from the game's own model" width="200" height="420" >
-      <div>
-        <h3>More than a row of buildings</h3>
-        <p>Villagers are born, grow up and go to work on their own: felling trees, sowing and harvesting, hauling sacks, hammering at a building site.</p>
-        <p class="tags">Settlement | Production | Seasons</p>
+  </article>
+  <article class="board reveal">
+    <h2 class="carved">From hamlet to stronghold</h2>
+    <p class="note">One lord's town, filmed from one spot as it grows.</p>
+    <!-- placeholder stills until the growth capture (same town, same camera) arrives -->
+    <div class="slider" data-labels="Hamlet,Village,Palisade,Stone walls">
+      <div class="layers">
+        <img src="media/town_cross_fields.webp" alt="A small hamlet among fields" width="1600" height="900">
+        <img src="media/town_coastal_close.webp" alt="A growing village by the coast" width="1600" height="900" loading="lazy">
+        <img src="media/town_lake_walled.webp" alt="A walled town beside a lake" width="1600" height="900" loading="lazy">
+        <img src="media/town_hill_fort.webp" alt="A stone-walled fort with towers on a hill" width="1600" height="900" loading="lazy">
       </div>
+      <input type="range" min="0" max="3" step="0.01" value="0" aria-label="Stage of growth">
+      <div class="stops"></div>
     </div>
-  </div>
-  <div class="strip">
-    <h3>One village, four seasons</h3>
-    <ul>
-      <li><img src="media/season_spring.webp" alt="The village in spring" width="1000" height="563" loading="lazy"><span>Spring</span></li>
-      <li><img src="media/season_summer.webp" alt="The village in summer, fields ripe" width="1000" height="563" loading="lazy"><span>Summer</span></li>
-      <li><img src="media/season_autumn.webp" alt="The village in autumn, golden fields" width="1000" height="563" loading="lazy"><span>Autumn</span></li>
-      <li><img src="media/season_winter.webp" alt="The village in winter, under snow" width="1000" height="563" loading="lazy"><span>Winter</span></li>
-    </ul>
-  </div>
+  </article>
 </section>
 
-<section id="war" class="block">
-  <p class="kicker">War &amp; defence</p>
-  <h2>Fight for the lands you have built</h2>
-  <div class="pair">
-    <figure class="framed">
-      <video autoplay muted loop playsinline preload="none" poster="media/battle.jpg" aria-hidden="true"><source src="media/battle.mp4" type="video/mp4"></video>
-      <figcaption class="tag">Two lords, twenty squads</figcaption>
-    </figure>
-    <div class="panel side host">
-      <p class="kicker">Lords take the field</p>
-      <ul>
-        <li><img src="media/unit_lord.webp" alt="" width="120" height="220" ><span>Lord</span></li>
-        <li><img src="media/unit_archer.webp" alt="" width="120" height="220" ><span>Archer</span></li>
-        <li><img src="media/unit_infantry.webp" alt="" width="120" height="220" ><span>Infantry</span></li>
-      </ul>
-    </div>
-  </div>
-  <p class="note">Lead your lord, field levies and defend a growing realm. War is declared, not stumbled into.</p>
-  <div class="strip">
-    <h3>No two towns alike</h3>
-    <ul>
-      <li><img src="media/town_hex_moat_close.webp" alt="A six-sided town inside a palisade and a water moat" width="1600" height="900" loading="lazy"><span>Moat &amp; palisade</span></li>
-      <li><img src="media/town_lake_walled.webp" alt="A stone-walled town beside a lake with fishing boats" width="1600" height="900" loading="lazy"><span>Lakeside walls</span></li>
-      <li><img src="media/town_cross_fields.webp" alt="A cross-shaped town with wide fields around it" width="1600" height="900" loading="lazy"><span>Crossroads town</span></li>
-      <li><img src="media/town_coastal_close.webp" alt="A coastal castle with round towers and a moat" width="1600" height="900" loading="lazy"><span>Coastal castle</span></li>
-    </ul>
-  </div>
+<section id="motion" class="pair">
+  <article class="board reveal">
+    <h2 class="carved">The whole land</h2>
+    <div class="framed"><video autoplay muted loop playsinline preload="metadata" poster="media/watch_gameplay_zoomout.jpg" aria-label="The camera pulls out from one street to the whole land">
+      <source src="media/watch_gameplay_zoomout.mp4" type="video/mp4"></video></div>
+    <p>From a single street to the whole coast in one pull of the wheel. Rivers, fords, hills and islands, shaped from real ground.</p>
+  </article>
+  <article class="board reveal">
+    <h2 class="carved">Squads hold the line</h2>
+    <div class="framed"><video autoplay muted loop playsinline preload="metadata" poster="media/battle.jpg" aria-label="Two lords' squads of spearmen and archers clash">
+      <source src="media/battle.mp4" type="video/mp4"></video></div>
+    <p>Spearmen and archers march in squads of twenty, form up on the line you draw, and the front rank takes the blow.</p>
+  </article>
 </section>
 
-<section id="modes" class="block">
-  <p class="kicker">Game modes</p>
-  <h2>Rule a realm, or walk it as one person</h2>
-  <div class="cards modes">
-    <article class="panel">
-      <h3>Realm mode</h3><span class="chip">The main game</span>
-      <p>Lead a lordship from its first homes to a lasting realm. Plan villages, farm the land, trade with distant lords and raise squads of spearmen and archers when diplomacy fails. Rival lords grow and fight on their own, so the land never stands still.</p>
-    </article>
-    <article class="panel">
-      <h3>Adventure mode</h3><span class="chip later">In development</span>
-      <p>Leave the throne behind and walk the same world as one person. Learn a trade, gather and craft your own gear, hire helpers, and settle in any town or found your own. Eat, sleep, haggle with merchants and hunt bounties, while the towns around you grow and their lords go to war.</p>
-      <ul class="icons" aria-label="Adventure items">
+<section id="close" class="board close reveal">
+  <h2 class="carved">Up close</h2>
+  <div class="close-grid">
+    <!-- placeholder until the house-plot close-up arrives -->
+    <div class="framed"><img src="media/town_row_houses.webp" alt="Cottages with fenced yards and gardens" width="1600" height="900" loading="lazy"></div>
+    <div class="parchment">
+      <p>Every home is laid out from four corner posts. Its yard fills with a garden, a woodpile and a fence as the family grows.</p>
+      <ul class="icons" aria-label="Items from Adventure mode">
         <li><img src="media/icon_iron_sword.webp" alt="Iron sword" width="64" height="64"></li>
         <li><img src="media/icon_iron_hammer.webp" alt="Iron hammer" width="64" height="64"></li>
         <li><img src="media/icon_iron_pickaxe.webp" alt="Iron pickaxe" width="64" height="64"></li>
         <li><img src="media/icon_steel_shield.webp" alt="Steel shield" width="64" height="64"></li>
         <li><img src="media/icon_bread.webp" alt="Bread" width="64" height="64"></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section id="modes" class="board reveal">
+  <h2 class="carved">Game modes</h2>
+  <div class="modes">
+    <article class="mode">
+      <div class="framed"><img src="media/town_hex_moat_close.webp" alt="A walled town with a moat" width="1600" height="900" loading="lazy"></div>
+      <h3>Realm mode <span class="chip">Playable now</span></h3>
+      <ul>
+        <li>Up to 8 players and 30 AI lords share one land.</li>
+        <li>Plan villages, farm, trade with distant lords and earn titles.</li>
+        <li>Raise squads of spearmen and archers when talks fail.</li>
+      </ul>
+    </article>
+    <article class="mode">
+      <span class="ribbon">In development</span>
+      <div class="framed"><video muted loop playsinline preload="metadata" poster="media/village_life.jpg" class="hover-play" aria-label="Villagers at work in the streets">
+        <source src="media/village_life.mp4" type="video/mp4"></video></div>
+      <h3>Adventure mode</h3>
+      <ul>
+        <li>One hero in a living sandbox, in the same world.</li>
+        <li>Learn a trade, craft your own gear and hire helpers.</li>
+        <li>Settle in any town or found your own, while lords go to war.</li>
+      </ul>
     </article>
   </div>
 </section>
 
-<section id="roadmap" class="block">
-  <p class="kicker">Roadmap</p>
-  <h2>From first settlement to a wider realm</h2>
-  <div class="cards three">
-    <article class="panel"><h3>Foundations</h3><p>Village, land and core economy</p><span class="chip">In progress</span></article>
-    <article class="panel"><h3>Expansion</h3><p>Trade, titles and regional growth</p><span class="chip">In progress</span></article>
-    <article class="panel"><h3>Public playtest</h3><p>A persistent shared realm</p><span class="chip later">Planned</span></article>
-  </div>
-</section>
-
-<section id="about" class="block">
-  <p class="kicker">Behind the game</p>
-  <div class="cards three">
-    <article class="panel">
-      <p class="kicker">Independent development</p>
-      <h3>Made in Hungary</h3>
-      <p>A solo-built medieval strategy game about village life, land and power.</p>
+<section class="pair lower">
+  <article id="roadmap" class="board reveal">
+    <h2 class="carved">Roadmap</h2>
+    <ol class="timeline">
+      <li><b>Foundations</b><span>Village life, land and the core economy</span><em class="chip">Playable</em></li>
+      <li><b>Expansion</b><span>Trade, titles and regional growth</span><em class="chip">In progress</em></li>
+      <li><b>Adventure mode</b><span>One hero, crafting, helpers and bounties</span><em class="chip dev">In development</em></li>
+      <li><b>Public playtest</b><span>Online realm play with other lords</span><em class="chip later">Planned</em></li>
+    </ol>
+  </article>
+  <div class="stack">
+    <article id="devlog" class="board reveal row">
+      <img src="media/card_growing_realms.jpg" alt="A growing town at dusk" width="640" height="360" loading="lazy">
+      <div><h2 class="carved">Devlog</h2><h3>From sketch to building</h3><p>How a cottage goes from a concept drawing to a model in the game.</p></div>
     </article>
-    <article id="devlog" class="panel">
-      <div class="framed"><img src="media/town_row_houses.webp" alt="Rows of cottages with gardens behind a palisade, fields outside" width="1600" height="900" loading="lazy"></div>
-      <p class="kicker">Latest devlog</p>
-      <h3>From sketch to building</h3>
-      <p>How a cottage goes from a concept drawing to a model in the game.</p>
-    </article>
-    <article class="panel">
-      <p class="kicker">Support the game</p>
-      <p>Follow development and help shape what comes next.</p>
+    <article id="support" class="board reveal">
+      <h2 class="carved">Support</h2>
+      <p>Follow development, read every devlog and help shape what comes next.</p>
       <span class="btn gold disabled" aria-disabled="true">Patreon opening soon</span>
     </article>
   </div>
 </section>
 
-<section id="faq" class="block">
-  <p class="kicker">FAQ</p>
-  <h2>Questions about the project</h2>
-  <div class="faq">
-    <div class="panel"><h3>What kind of game is Fief &amp; Field?</h3><p>A medieval strategy game about settlement, trade, titles and war.</p></div>
-    <div class="panel"><h3>Which platforms are planned?</h3><p>PC is the current development target. Store details will follow.</p></div>
-    <div class="panel"><h3>Will it have multiplayer?</h3><p>Online play is being developed alongside a single-player mode.</p></div>
-    <div class="panel"><h3>How is the game made?</h3><p>Hand-built systems plus AI tools, used openly: Meshy for 3D models, Claude for code, Codex for networking, ElevenLabs for narration and sounds.</p></div>
-  </div>
+<section id="faq" class="board reveal">
+  <h2 class="carved">Questions</h2>
+  <details><summary>What kind of game is Fief &amp; Field?</summary><p>A medieval strategy game about settlement, trade, titles and war, seen from above.</p></details>
+  <details><summary>Which platforms are planned?</summary><p>PC first. Store details will follow.</p></details>
+  <details><summary>Will it have multiplayer?</summary><p>Yes. Up to 8 players and 30 AI lords can share one match. Single-player is there too.</p></details>
+  <details><summary>How is the game made?</summary><p>Hand-built systems plus AI tools, used openly: Meshy for 3D models, Claude for code, Codex for networking, ElevenLabs for narration and sounds.</p></details>
 </section>
 
+</div>
 </main>
 
 <footer class="foot">
-  <div>
-    <p class="mark">Fief &amp; Field</p>
-    <p class="small">Independent medieval strategy</p>
-  </div>
-  <nav aria-label="Footer">
-    <a href="#world">World</a> <a href="#gameplay">Gameplay</a> <a href="#roadmap">Roadmap</a> <a href="#devlog">Devlog</a> <a href="#about">Support</a>
-  </nav>
+  <img src="media/logo.webp" alt="" width="120" height="105" loading="lazy">
+  <p>Independent medieval strategy, made in Hungary.</p>
+  <nav aria-label="Footer"><a href="#seasons">Seasons</a> <a href="#modes">Modes</a> <a href="#roadmap">Roadmap</a> <a href="#devlog">Devlog</a> <a href="#support">Support</a></nav>
 </footer>
 
-<script>
-  const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
-  menu.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    menu.setAttribute('aria-expanded', open);
-  });
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches)
-    document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); });
-</script>
+<script src="site.js"></script>
 </body>
 </html>
