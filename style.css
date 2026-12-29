@@ -239,7 +239,7 @@ details p { padding: 0 0 0.8rem 1.4rem; }
 .siege { text-align: center; }
 .siege-sub { margin: 0 auto 1rem; font-size: 1.2rem; color: var(--bone) !important; }
 .siege-art { border: 2px solid #b8984a; box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.4); overflow: hidden; }
-.siege-art img { width: 100%; aspect-ratio: 1180 / 270; object-fit: cover; transform: scale(1.06); transition: transform 2.4s cubic-bezier(.2, .7, .2, 1); }
+.siege-art img { width: 100%; aspect-ratio: 2172 / 651; object-fit: cover; transform: scale(1.06); transition: transform 2.4s cubic-bezier(.2, .7, .2, 1); }
 .siege.in .siege-art img { transform: none; }
 .siege-track { overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; cursor: grab; margin-top: 1rem; }
 .siege-track::-webkit-scrollbar { display: none; }
