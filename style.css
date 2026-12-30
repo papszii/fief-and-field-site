@@ -168,6 +168,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .stops button[aria-pressed="true"] { color: #fff3d0; background: linear-gradient(180deg, #a3331f, #5e170e); border-color: #c08a4a; }
 
 /* ---------- up close ---------- */
+.build-steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2.5vw, 2rem); margin-top: 1.2rem; counter-reset: step; }
+.build-steps li { counter-increment: step; }
+.build-steps .framed { margin: 0 0 0.8rem; background: #f4ecdc; }
+.build-steps .framed img { aspect-ratio: 532 / 590; object-fit: contain; display: block; }
+.build-steps h3::before { content: counter(step) ". "; color: var(--gold); }
+@media (max-width: 760px) { .build-steps { grid-template-columns: 1fr; } }
 .close-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(1rem, 2.5vw, 2rem); align-items: center; }
 .close-grid .framed { margin: 0; }
 .parchment {
